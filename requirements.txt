@@ -1,4 +1,4 @@
 snakemake==5.10.0
-docutils==0.15
+docutils==0.23.1
 boto3
 kubernetes
